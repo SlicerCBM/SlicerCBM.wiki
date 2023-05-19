@@ -5,6 +5,19 @@ NOTES:
 
 # Biomechanics-based image registration
 
+## Files
+
+### Input
+
+Craniotomy-induced brain shift
+
+| preop.nrrd | preop |
+| intraop.nrrd | intraop |
+
+### Output
+
+| vtk | surface mesh |
+
 ## Data
 
 Steps used for all cases
